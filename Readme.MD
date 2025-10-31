@@ -27,7 +27,7 @@ npm install
 
 3. Set up PostgreSQL database:
    - Create database: `CREATE DATABASE assignment-msi;`
-   - Run schema: `psql -U postgres -d assignment-msi -f ../database.sql`
+   - Run schema: `psql -U username -d assignment-msi -f ../database.sql`
    - All Password `password123`
 
 4. Create `.env` file (see backend/README.md for details)

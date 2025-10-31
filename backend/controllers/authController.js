@@ -38,6 +38,8 @@ export const login = async (req, res) => {
         full_name: user.full_name,
         phone: user.phone,
         address: user.address,
+        role: user.role,
+        created_at: user.created_at
       },
     });
   } catch (error) {
